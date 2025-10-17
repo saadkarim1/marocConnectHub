@@ -1,0 +1,45 @@
+.addForm {
+	/* From https://css.glass */
+	background: rgba(214, 231, 255, 0.63);
+	border-radius: 16px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(11.6px);
+	-webkit-backdrop-filter: blur(11.6px);
+	border: 1px solid rgba(214, 231, 255, 1);
+}
+
+/* single jumping element */
+.jumper {
+	animation: jumpe 0.75 ease-in-out infinite;
+}
+
+@keyframes jumpe {
+	0%,
+	100% {
+		transform: scale(0);
+	}
+	50% {
+		transform: scale(1);
+	}
+}
+/* keyframes: translateY up then land */
+@keyframes jump1 {
+	0% {
+		transform: translateY(0) scaleY(1);
+	}
+	20% {
+		transform: translateY(-34px) scaleY(0.95);
+	} /* lift */
+	50% {
+		transform: translateY(-36px) scaleY(1.02);
+	} /* top */
+	70% {
+		transform: translateY(-0.36px) scaleY(0.98);
+	} /* coming down */
+	100% {
+		transform: translateY(0) scaleY(1);
+	} /* landed */
+}
+
+
+

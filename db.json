@@ -1,0 +1,405 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "userName": "saad",
+      "email": "Saad@example.com",
+      "password": "saad",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "userName": "karim",
+      "email": "karim@example.com",
+      "password": "karim",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "userName": "ahmed",
+      "email": "ahmed@example.com",
+      "password": "ahmed",
+      "role": "Invester"
+    },
+    {
+      "id": "95f7",
+      "userName": "houda",
+      "email": "houda@gmail.com",
+      "password": "houda",
+      "role": "user"
+    },
+    {
+      "id": "0043",
+      "userName": "houda",
+      "email": "houda@gmail.com",
+      "password": "houda",
+      "role": "user"
+    },
+    {
+      "id": "317a",
+      "userName": "hamza",
+      "email": "hamza@gmail.com",
+      "password": "hamza",
+      "role": "user"
+    },
+    {
+      "id": "0c0f",
+      "userName": "achraf",
+      "email": "achraf@gmail.com",
+      "password": "achraf",
+      "role": "user"
+    },
+    {
+      "id": "da1c",
+      "userName": "mohammed",
+      "email": "mohammed@gmail.com",
+      "password": "mohammed",
+      "role": "user"
+    },
+    {
+      "id": "3a01",
+      "userName": "sara",
+      "email": "sara@gmail.com",
+      "password": "sara",
+      "role": "user"
+    },
+    {
+      "id": "bf91",
+      "userName": "ostora",
+      "email": "ostora@gmail.com",
+      "password": "ostora",
+      "role": "user"
+    },
+    {
+      "id": "d5bf",
+      "userName": "othmane",
+      "email": "othmane@gmail.com",
+      "password": "othmane",
+      "role": "user"
+    }
+  ],
+  "Events": [
+    {
+      "id": "1",
+      "title": "Coding",
+      "description": "1:description of an event description of an event description of an event",
+      "location": "Casablanca",
+      "date": "12/07/2026",
+      "members": [
+        "2"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "wokShop",
+      "description": "2:description of an event description of an event description of an event",
+      "location": "Rabat",
+      "date": "12/07/2026",
+      "members": [
+        "2"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "wokShop",
+      "description": "2:description of an event description of an event description of an event",
+      "location": "Rabat",
+      "date": "12/07/2026",
+      "members": [
+        "2"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "wokShop",
+      "description": "2:description of an event description of an event description of an event",
+      "location": "Rabat",
+      "date": "12/07/2026",
+      "members": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "wokShop",
+      "description": "2:description of an event description of an event description of an event",
+      "location": "Rabat",
+      "date": "12/07/2026",
+      "members": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "id": "4238",
+      "title": "saad",
+      "description": "saadakrim saadakrim saadakrim",
+      "city": "Fès",
+      "date": "2025-10-18",
+      "members": []
+    }
+  ],
+  "startUps": [
+    {
+      "id": "95fb",
+      "title": "google",
+      "description": "Tools for search and innovation.",
+      "secteur": "Tech",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550175/t82lbvyxpcey41t7ljml.png"
+    },
+    {
+      "id": "9a36",
+      "title": "react",
+      "description": "Build fast UIs.",
+      "secteur": "Tech",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550266/f2vfp4jptriaampwdzsr.png"
+    },
+    {
+      "id": "8033",
+      "title": "slack",
+      "description": "Team chat made easy.",
+      "secteur": "Tech",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550430/lh726jfz6atcvo6amcpx.png"
+    },
+    {
+      "id": "9fb6",
+      "title": "chatgpt",
+      "description": "AI for smarter conversations.",
+      "secteur": "AI",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550633/cibxws7gkaj66dqnyrg7.png"
+    },
+    {
+      "id": "f04f",
+      "title": "airbnb",
+      "description": "Stay anywhere, like home.",
+      "secteur": "Tourisme",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550747/wixtq8febvnif6iowcn9.png"
+    },
+    {
+      "id": "a877",
+      "title": "shopify",
+      "description": "Sell online with ease.",
+      "secteur": "E-commerce",
+      "img": "https://res.cloudinary.com/dw16bproa/image/upload/v1760550887/mmqubs5uu7tlsrvyn7ku.png"
+    }
+  ],
+  "cities": [
+    {
+      "city": "Casablanca",
+      "lat": "33.5333",
+      "lng": "-7.5833",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Casablanca-Settat",
+      "capital": "admin",
+      "population": "3499000",
+      "population_proper": "3499000",
+      "id": "9db8"
+    },
+    {
+      "city": "Fès",
+      "lat": "34.0433",
+      "lng": "-5.0033",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Fès-Meknès",
+      "capital": "admin",
+      "population": "1112072",
+      "population_proper": "1112072",
+      "id": "0911"
+    },
+    {
+      "city": "Marrakech",
+      "lat": "31.6300",
+      "lng": "-8.0089",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Marrakech-Safi",
+      "capital": "admin",
+      "population": "966987",
+      "population_proper": "966987",
+      "id": "a072"
+    },
+    {
+      "city": "Tangier",
+      "lat": "35.7767",
+      "lng": "-5.8039",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Tanger-Tétouan-Al Hoceïma",
+      "capital": "admin",
+      "population": "947952",
+      "population_proper": "947952",
+      "id": "5687"
+    },
+    {
+      "city": "Sale",
+      "lat": "34.0333",
+      "lng": "-6.8000",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Rabat-Salé-Kénitra",
+      "capital": "",
+      "population": "850403",
+      "population_proper": "850403",
+      "id": "58f2"
+    },
+    {
+      "city": "Rabat",
+      "lat": "34.0209",
+      "lng": "-6.8416",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Rabat-Salé-Kénitra",
+      "capital": "primary",
+      "population": "572717",
+      "population_proper": "572717",
+      "id": "9c36"
+    },
+    {
+      "city": "Meknès",
+      "lat": "33.8950",
+      "lng": "-5.5547",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Fès-Meknès",
+      "capital": "",
+      "population": "520428",
+      "population_proper": "520428",
+      "id": "51e7"
+    },
+    {
+      "city": "Oujda-Angad",
+      "lat": "34.6867",
+      "lng": "-1.9114",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Oriental",
+      "capital": "admin",
+      "population": "494252",
+      "population_proper": "494252",
+      "id": "440b"
+    },
+    {
+      "city": "Kenitra",
+      "lat": "34.2500",
+      "lng": "-6.5833",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Rabat-Salé-Kénitra",
+      "capital": "",
+      "population": "431282",
+      "population_proper": "431282",
+      "id": "520a"
+    },
+    {
+      "city": "Agadir",
+      "lat": "30.4333",
+      "lng": "-9.6000",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Souss-Massa",
+      "capital": "admin",
+      "population": "421844",
+      "population_proper": "421844",
+      "id": "403c"
+    },
+    {
+      "city": "Tétouan",
+      "lat": "35.5667",
+      "lng": "-5.3667",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Tanger-Tétouan-Al Hoceïma",
+      "capital": "",
+      "population": "380787",
+      "population_proper": "380787",
+      "id": "6424"
+    },
+    {
+      "city": "Temara",
+      "lat": "33.9267",
+      "lng": "-6.9122",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Rabat-Salé-Kénitra",
+      "capital": "",
+      "population": "313510",
+      "population_proper": "313510",
+      "id": "f786"
+    },
+    {
+      "city": "Safi",
+      "lat": "32.2833",
+      "lng": "-9.2333",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Marrakech-Safi",
+      "capital": "",
+      "population": "308508",
+      "population_proper": "308508",
+      "id": "8a8c"
+    },
+    {
+      "city": "El Jadid",
+      "lat": "33.2333",
+      "lng": "-8.5000",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Casablanca-Settat",
+      "capital": "",
+      "population": "220181",
+      "population_proper": "220181",
+      "id": "99f1"
+    },
+    {
+      "city": "Laâyoune",
+      "lat": "27.1536",
+      "lng": "-13.2033",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Laâyoune-Sakia El Hamra",
+      "capital": "",
+      "population": "217732",
+      "population_proper": "217732",
+      "id": "ce25"
+    },
+    {
+      "city": "Mohammedia",
+      "lat": "33.6833",
+      "lng": "-7.3833",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Casablanca-Settat",
+      "capital": "",
+      "population": "208612",
+      "population_proper": "208612",
+      "id": "50d0"
+    },
+    {
+      "city": "Kouribga",
+      "lat": "32.8833",
+      "lng": "-6.9167",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Béni Mellal-Khénifra",
+      "capital": "",
+      "population": "196196",
+      "population_proper": "196196",
+      "id": "d8f8"
+    },
+    {
+      "city": "Nador",
+      "lat": "35.1667",
+      "lng": "-2.9333",
+      "country": "Morocco",
+      "iso2": "MA",
+      "admin_name": "Oriental",
+      "capital": "",
+      "population": "161726",
+      "population_proper": "161726",
+      "id": "2961"
+    }
+  ]
+}
